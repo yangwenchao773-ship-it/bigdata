@@ -1,0 +1,9 @@
+metric,value
+total_scenarios,11.0
+pareto_points,11.0
+best_time_alpha,1.0
+best_cost_alpha,0.0
+min_time_years,186.67945205479452
+max_time_years,5752.331506849315
+min_npv_billion,539.6874447046738
+max_npv_billion,1718.4793364678806

@@ -1,0 +1,9 @@
+metric,value
+total_scenarios,11.0
+pareto_points_3d,4.0
+best_env_alpha,0.0
+worst_env_alpha,0.6000000000000001
+min_env_Mtons,391.9608
+max_env_Mtons,1900.1857125
+earth_rocket_impact_tons,9900.0
+anchor_rocket_impact_tons,3450.0

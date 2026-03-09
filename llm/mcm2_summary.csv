@@ -1,0 +1,6 @@
+metric,value
+total_scenarios,11.0
+simulations_per_scenario,200.0
+total_simulations,2200.0
+pareto_points,11.0
+best_robust_alpha,0.0

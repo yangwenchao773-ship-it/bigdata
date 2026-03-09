@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "智能浏览历史采集器",
+  "version": "1.0.0",
+  "description": "智能采集浏览历史并发送到后端进行AI分析",
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
